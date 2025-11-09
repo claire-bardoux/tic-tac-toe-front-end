@@ -1,19 +1,28 @@
 import { Component } from '@angular/core';
+import { BoardComponent } from './components/board/board.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
+  imports: [BoardComponent],
   template: `
-    <main>
-      <h1>Hello World</h1>
-    </main>
+    <div class="app-container">
+      <h1>Tic Tac Toe</h1>
+      <app-board></app-board>
+    </div>
   `,
   styles: [`
-    main {
-      padding: 1rem;
-      max-width: 800px;
-      margin: 0 auto;
+    .app-container {
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 30px;
     }
   `]
 })
-export class App {}
+export class App {
+  title = 'tic-tac-toe';
+}
