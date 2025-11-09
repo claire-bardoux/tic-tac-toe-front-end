@@ -1,59 +1,106 @@
-# TicTacToeFrontEnd
+# Tic Tac Toe Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.9.
+A modern Tic Tac Toe game built with Angular, featuring a clean and responsive design.
 
-## Development server
+## Basic features to implement 
 
-To start a local development server, run:
+- [ ] Interactive 3x3 game board
+- [ ] Turn-based gameplay (X and O players)
+- [ ] Win detection
+- [ ] Game state management
+- [ ] Responsive design for all devices
+- [ ] Score tracking
 
-```bash
-ng serve
+## Technologies Used
+
+- Angular 20.3.0
+- TypeScript
+- HTML5
+- CSS3
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── components/
+│   │   ├── board/        # Game board component
+│   │   ├── square/       # Individual square component
+│   │   └── game/         # Main game component
+│   ├── models/          # Game interfaces and types
+│   ├── services/        # Game logic and state management
+│   └── app.ts           # Root component
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Getting Started
 
-## Code scaffolding
+### Prerequisites
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Node.js (v18 or higher)
+- npm (comes with Node.js)
+- Angular CLI
 
-```bash
-ng generate component component-name
-```
+### Installation
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+1. Clone the repository
+   ```bash
+   git clone <repository-url>
+   ```
 
-```bash
-ng generate --help
-```
+2. Navigate to the project directory
+   ```bash
+   cd tic-tac-toe-front-end
+   ```
 
-## Building
+3. Install dependencies
+   ```bash
+   npm install
+   ```
 
-To build the project run:
+4. Start the development server
+   ```bash
+   ng serve
+   ```
 
-```bash
-ng build
-```
+5. Open your browser and navigate to `http://localhost:4200`
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Development Guidelines
 
-## Running unit tests
+### Components
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+- **Board Component**: Manages the game board layout and state
+- **Square Component**: Represents individual squares in the game board
+- **Game Component**: Handles game logic and player turns
 
-```bash
-ng test
-```
+### Game Rules
 
-## Running end-to-end tests
+1. Players take turns placing their marks (X or O)
+2. First player to get 3 in a row (horizontal, vertical, or diagonal) wins
+3. If all squares are filled and no winner, game is a draw
 
-For end-to-end (e2e) testing, run:
+## Contributing
 
-```bash
-ng e2e
-```
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Future Enhancements
 
-## Additional Resources
+- [ ] Add multiplayer support
+- [ ] Implement AI opponent
+- [ ] Add game history
+- [ ] Add animations
+- [ ] Add sound effects
+- [ ] Add player customization
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details
+
+## Acknowledgments
+
+- Angular Documentation
+- Modern TypeScript practices
+- Clean code principles

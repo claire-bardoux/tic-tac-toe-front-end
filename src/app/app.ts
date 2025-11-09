@@ -1,12 +1,19 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  template: `
+    <main>
+      <h1>Hello World</h1>
+    </main>
+  `,
+  styles: [`
+    main {
+      padding: 1rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+  `]
 })
-export class App {
-  protected readonly title = signal('tic-tac-toe-front-end');
-}
+export class App {}
